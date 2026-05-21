@@ -1,0 +1,6 @@
+{
+  "name": "Top-Down Arcade Racer",
+  "description": "An aesthetic 2D arcade-style top-down racing game with dynamic drifting, competitive pathfinding AI, multiple map environments, and synthesized sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
